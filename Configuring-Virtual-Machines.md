@@ -1,0 +1,1 @@
+Installed both windows and ubuntu operating systems. 
