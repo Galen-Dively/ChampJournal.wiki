@@ -1,0 +1,1 @@
+I am doing my lab in the Virtual Desktop. For the first exercise I called my program "Program". For the compare instructions I used 7 as my value. For the 10th question I created a new program with the base address set at 200.
