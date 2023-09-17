@@ -1,0 +1,2 @@
+There are two main types of memory, Random-Access Memory(RAM) and read-only memory(ROM). 
+Rom data cannot be changed. Dynamic RAM(DRAM) and static RAM(SRAM) are the two main types of RAM. SRAM is faster then DRAM but is more expensive. DRAMS have to refresh which helps with the leak of charge. SRAM is cache memory. A parity bit change to 0 or 1 based on even parity. A swap file is space on a hard drive that an application can use as RAM. When manually configuring a swap file the size should be minimum that amount of installed RAM.
