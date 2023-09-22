@@ -1,0 +1,3 @@
+I launched the Windows Virtual Desktop Interface. I used to google chrome on my VDI to download the images. I was able to use vol to find the date and time of when an Image was taken. Using "vol.exe  -f xp-laptop-2005-07-04-1430.img pslist" I was able to get a list of running processes from the memory. Or at least processes that would have been running when the memory was cloned. Firefox was one of the last processes on the list. Its cool how you can extract a program from memory and use it. For my RAM image I chose "charlie-2009-11-24.mddramimage.zip". 
+
+Using vol.exe you can see when an image was taken of ram, what processes were running in the RAM, and more.
