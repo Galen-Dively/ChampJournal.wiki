@@ -1,0 +1,1 @@
+I used my virtual machine for this lab. I opened performance monitor and checked. I checked Avg. Disk sec/Read and Avg. Disk sec/Transfer. These are useful to understand how much reading and writing the disk is doing, and can do. The graph it resulted in did not surprise me much.
