@@ -44,5 +44,7 @@ Set firewall rules for httpd using firewall-cmd (ports 80tcp/443tcp)
 Set Syslog Config [Can be found here](https://github.com/Galen-Dively/ChampJournal/wiki/SEC350-syslog#on-monitored-systems)
 
 ### LOG01
-All command used for setting up rsyslog are here: [Syslog Log Server](https://github.com/Galen-Dively/ChampJournal/wiki/SEC350-syslog#on-log-server)
+All command used for setting up rsyslog are here: [Syslog Log Server](https://github.com/Galen-Dively/ChampJourna
 ## Network Diagram After Lab
+<img width="691" height="558" alt="Untitled Diagram-Page-1 drawio" src="https://github.com/user-attachments/assets/7ba51a3a-b735-47ee-a87e-611de5b57fdb" />
+l/wiki/SEC350-syslog#on-log-server)
