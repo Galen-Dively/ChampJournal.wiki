@@ -3,5 +3,7 @@ This journal is for documentation and troubeshooting related to labs in this cla
 
 
 # Labs
-
+* [Lab #1: DMZ and Routing](https://github.com/Galen-Dively/ChampJournal/wiki/SEC%E2%80%90350-Lab-1:-DMZ-and-Routing)
 # Helpful Pages
+* [Useful vyos commands](https://github.com/Galen-Dively/ChampJournal/wiki/SEC%E2%80%90350-VYOS)
+* [Syslog tips](https://github.com/Galen-Dively/ChampJournal/wiki/SEC350-syslog)
