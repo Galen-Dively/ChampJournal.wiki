@@ -38,7 +38,30 @@ Restart Service:
 Write a Test Message:
 `logger -t test <MESSAGE>`
 
+## Other Configurations
 
+### Accurate  Time Data
+
+To get accurate timedate data in syslog messages we need to edit a certain setting in `/etc/rsyslog.conf`
+
+We are looking for the value `$ActionFileDefaultTemplate` in the configuration file and we need to comment it out using a `#`
+
+### Logging authorization events
+Access `/etc/rysylog.d/sec350.conf` and add `authpriv.* @172.16.50.5`
+
+## Drop In Configurations
+
+### SEC-350 Drop In Configuration
+```json
+module(load="imudp")
+input(type="imudp" port="514" ruleset="RemoteDevice")
+template(name="DynFile" type="string"
+	string="/var/log/remote-syslog/%HOSTNAME%/%$YEAR%.%$MONTH%.%$DAY%.%PROGRAMNAME%.log"
+)
+ruleset(name="RemoteDevice"){
+	action(type="omfile" dynaFile="DynFile")
+}
+```
 
 
 

@@ -61,3 +61,17 @@ Set Network
 Set DNS system
 
 `set service dns forwarding system`
+
+## User Management
+Change Password
+
+`set system login user vyos authentication plaintext-password "password"`
+
+## Logging
+
+Get Authorization Events
+
+`set system syslog remote 172.16.50.5 facility authpriv level info`
+
+
+``

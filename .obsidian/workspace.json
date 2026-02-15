@@ -8,17 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "e85204fdea6a6408",
+            "id": "c3161d01a8fccc12",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "SEC-350/SEC-350-Timezones-and-Logging.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "SEC-350-Timezones-and-Logging"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "SEC-350/SEC-350-Timezones-and-Logging.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Home"
+              "title": "Backlinks for SEC-350-Timezones-and-Logging"
             }
           },
           {
@@ -156,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md",
+                "file": "SEC-350/SEC-350-Timezones-and-Logging.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Home"
+              "title": "Outline of SEC-350-Timezones-and-Logging"
             }
           }
         ],
@@ -185,21 +185,25 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0d273d354e65af08",
+  "active": "c3161d01a8fccc12",
   "lastOpenFiles": [
-    "Untitled.base",
-    "Home.md",
-    "SEC‐350-Lab-1:-DMZ-and-Routing.md",
+    "Untitled.canvas",
+    "SEC-350/Network Diagram.md",
+    "SEC-350/SEC350-syslog.md",
+    "SEC-350/SEC‐350-VYOS.md",
     "SEC-350/SEC‐350-Lab-1:-DMZ-and-Routing.md",
-    "_Sidebar.md",
-    "SYS-120/Volatility-Lab-Journal.md",
+    "SEC-350/SEC-350-Timezones-and-Logging.md",
+    "Home.md",
+    "SEC-350/SEC350-Tech-Journal.md",
     "Untitled.md",
+    "_Sidebar.md",
+    "Untitled.base",
+    "SEC‐350-Lab-1:-DMZ-and-Routing.md",
+    "SYS-120/Volatility-Lab-Journal.md",
     "SYS-265/SYS265-Home.md",
     "SYS-255/SYS255-Home.md",
     "SYS-265/SYS‐265-Tech-Journal.md",
     "SYS-255/SYS‐255-Tech-Journal.md",
-    "SEC-350/SEC350-Tech-Journal.md",
-    "SEC-350/SEC350-syslog.md",
     "SYS-255/Scripting-Lab-#2-Journal.md",
     "SEC-350",
     "SYS-255/Lab-‐-System-Admin‐-Event-Management-Journal.md",
@@ -214,7 +218,6 @@
     "SYS-265",
     "SYS-255",
     "SYS-120/Lab-Journal-‐-I-O-#1.md",
-    "SYS-120/Configuring-Virtual-Machines.md",
-    "SYS-120/CPU-Hardware-Lab.md"
+    "SYS-120/Configuring-Virtual-Machines.md"
   ]
 }
