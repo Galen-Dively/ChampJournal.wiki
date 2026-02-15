@@ -8,5 +8,5 @@ This journal is for documentation and troubeshooting related to labs in this cla
 * # Helpful Pages
 * [Useful vyos commands](https://github.com/Galen-Dively/ChampJournal/wiki/SEC%E2%80%90350-VYOS)
 * [Syslog tips](https://github.com/Galen-Dively/ChampJournal/wiki/SEC350-syslog)
-* [Network Diagram](addlinkingithub)
-* [Time Settings](Addthis)
+* [Network Diagram](https://github.com/Galen-Dively/ChampJournal/wiki/SEC350:-Network-Diagrams)
+* [Time Settings](https://github.com/Galen-Dively/ChampJournal/wiki/SEC350:-Time-Settings)
